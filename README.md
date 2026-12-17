@@ -2,6 +2,18 @@
 
 FastAPI와 Supabase를 사용합니다. 공고 탐색·상세 조회, 사용자별 조건과 신청 준비 상태, LangGraph 상담, 운영 조회 API를 제공합니다.
 
+## 설계·운영 문서
+
+| 문서 | 내용 |
+| --- | --- |
+| [문서 전체 보기](docs/README.md) | 설계·운영 보고서와 검증 기록 안내 |
+| [멀티 에이전트 설계](docs/01-multi-agent-architecture.md) | 역할별 LLM 판단, 조건 질문, 하이브리드 검색·재검색 |
+| [배포·장애 복구](docs/02-deployment-and-recovery.md) | 실제 EC2 장애·자동 복구, 상태 확인·요청 분산 |
+| [CI/CD·일일 수집](docs/03-cicd-results.md) | 자동 배포, 공고 수집·임베딩 갱신과 알림 |
+| [실행 증거](docs/evidence/README.md) | 실제·모의 시험을 구분한 결과와 로그 |
+
+실제 화면은 [프론트 사용 화면](https://github.com/joel10195/aio-03-p3-1team-frontend/blob/main/docs/screenshots/README.md), 전체 프로젝트 소개는 [통합 제출 저장소](https://github.com/encore-ai-campus/aio-03-p3-team1)에서 확인할 수 있습니다.
+
 ## 실행
 
 uv와 Python 3.11을 기준으로 실행합니다. 의존성은 `pyproject.toml`에 선언하고, 개발과 CI에서는 `uv.lock`의 버전으로 환경을 맞춥니다.
